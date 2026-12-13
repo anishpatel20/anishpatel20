@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=220&section=header&text=Anishkumar%20Patel&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20MERN%20Developer&descSize=20&descAlignY=58" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=220&section=header&text=Anishkumar%20Jitubhai%20Patel&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20MERN%20Developer&descSize=20&descAlignY=58" width="100%" />
 
 <a href="https://github.com/anishpatel20">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=640&lines=Full-Stack+MERN+Developer;Building+Production-Deployed+Web+Apps;RAG+%26+LLM-Powered+Developer+Tools;170%2B+Problems+Solved+on+LeetCode" alt="Typing SVG" />
